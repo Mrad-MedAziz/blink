@@ -10,6 +10,8 @@ I started this project after wondering how a ninja robot could move in the shado
 
 This is work in progress, in a 2D simulation only.
 
+There is also a [two-minute film of the idea](https://mrad-medaziz.github.io/projects/blink/simulation.mp4). It is an illustration, not the experiment or its data.
+
 ## The setup
 
 The robot crosses a room with 2, 3 or 4 crates. The adversary can push it at most once between two looks. It always knows where the robot and the crates are, and it knows the robot's timing rule. With random timing, it does not know when the next look will come.
