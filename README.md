@@ -4,6 +4,10 @@ A robot can save energy by looking around only from time to time. Between two lo
 
 I started this project after wondering how a ninja robot could move in the shadows. The question became: **how much does predictable timing cost the robot, and does random timing fix it?**
 
+[![A robot in a server room, with a blue ghost at the place where it thinks it is. Click to watch the video.](figures/video.jpg)](https://mrad-medaziz.github.io/#blink)
+
+*Click the picture to watch the 2-minute film and try pushing the robot yourself. The film explains the idea in a 3D scene; the results below come from the separate 2D simulation.*
+
 This is work in progress, in a 2D simulation only.
 
 ## The setup
